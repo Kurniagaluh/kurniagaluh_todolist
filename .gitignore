@@ -1,0 +1,20 @@
+# Folder hasil kompilasi (Binary)
+[Bb]in/
+[Oo]bj/
+
+# File konfigurasi Visual Studio & VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Database SQLite (Agar rekruter mulai dengan DB bersih)
+*.db
+*.db-shm
+*.db-wal
+
+# File sistem & Log
+*.log
+.DS_Store
